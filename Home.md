@@ -21,7 +21,7 @@ Your project must have Elysia installed. The Elysia version must be >=1.0.0.
 
 There are two ways you can add logging to your project. 
 
-1. Creating a [logging configuration](https://github.com/cybercoder-naj/logestic/wiki/).
+1. Creating a [logger by configuration](https://github.com/cybercoder-naj/logestic/wiki/).
 1. Using a [preset](https://github.com/cybercoder-naj/logestic/wiki/).
 
 ## Contributors
