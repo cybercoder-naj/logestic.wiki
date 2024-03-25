@@ -4,7 +4,7 @@ An advanced and customisable logging library for [ElysiaJS](https://elysiajs.com
 
 - [Installation](#installation)
 - [Usage](#usage)
-- [Community Presets](https://github.com/cybercoder-naj/logestic/wiki)
+- [Community Presets](https://github.com/cybercoder-naj/logestic/wiki/Presets)
 - [Contributors](#contributors)
 
 ## Installation
@@ -21,8 +21,8 @@ Your project must have Elysia installed. The Elysia version must be >=1.0.0.
 
 There are two ways you can add logging to your project. 
 
-1. Creating a [logger by configuration](https://github.com/cybercoder-naj/logestic/wiki/).
-1. Using a [preset](https://github.com/cybercoder-naj/logestic/wiki/).
+1. Creating a [logger by configuration](https://github.com/cybercoder-naj/logestic/wiki/Logging-Configuration).
+1. Using a [preset](https://github.com/cybercoder-naj/logestic/wiki/Presets).
 
 ## Contributors
 
