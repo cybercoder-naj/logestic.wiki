@@ -131,3 +131,4 @@ Here is the list of all attributes:
 1. `status` - The status code of the response
 1. `referer` - The referer URL of the request
 1. `userAgent` - The user agent string of the client making the request
+1. `duration` - Time taken from after receiving a request to before sending the response.
