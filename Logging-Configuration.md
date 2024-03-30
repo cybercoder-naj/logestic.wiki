@@ -100,17 +100,16 @@ type FormatObj = {
 format(this: Logestic, formatAttrs: FormatObj) => Elysia
 ```
 
-[Elysia's lifecycle](https://elysiajs.com/essential/life-cycle.html#life-cycle) dictates we have different functions to format successful requests and requests that throw some error. `Logestic` uses [`chalk`](https://www.npmjs.com/package/chalk) as a dependency for its [presets](https://github.com/cybercoder-naj/logestic/wiki/) and also re-exports this class. The parameters you chose to use via `.use()` are passed to `onSuccess` for formatting. Destructuring other attributes in the argument to `onSuccess` will be undefined.
+[Elysia's lifecycle](https://elysiajs.com/essential/life-cycle.html#life-cycle) dictates we have different functions to format successful requests and requests that throw some error. `Logestic` uses [`chalk`](https://www.npmjs.com/package/chalk) as a dependency for its [presets](https://github.com/cybercoder-naj/logestic/wiki/) and also re-exports this class. The parameters you chose to use via `.use()` are passed to `onSuccess` for formatting.
 
 > The attributes specified in `.use()` only alter the attributes passed inside `onSuccess`. For `onFailure`, all destructured variables are fixed, defined, and uncustomisable.
 
 ```typescript
   .use(['method', 'status'])
   .format({
-    onSuccess({ method, status, time }) {
+    onSuccess({ method, status }) {
       // method - GET, POST
       // status - 200, 402, Unauthorized
-      // time - undefined i.e. did not specify to use it.
     },
     onFailure({ request, error, code, datetime }) { 
       // All of the above are defined. 
