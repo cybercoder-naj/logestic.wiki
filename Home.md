@@ -27,4 +27,4 @@ There are two ways you can add logging to your project.
 ## Contributors
 
 - [@cybercoder-naj](https://github.com/cybercoder-naj)
-- [@fecony](https://github.com/fecony) (For suggestion solution to type-safety)
+- [@fecony](https://github.com/fecony) (For suggesting solution to type-safety)
