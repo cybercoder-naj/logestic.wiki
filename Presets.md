@@ -19,8 +19,11 @@ Here is a list of presets:
 <details>
 <summary>common</summary>
 <pre>  .use(Logestic.preset('common'))</pre>
+<img src="https://github.com/cybercoder-naj/logestic/blob/main/screenshots/common.png?raw=true" alt="Common Preset">
 </details>
+
 <details>
 <summary>fancy</summary>
-<i>Picture to be added</i>
+<pre>  .use(Logestic.preset('fancy'))</pre>
+<img src="https://github.com/cybercoder-naj/logestic/blob/main/screenshots/fancy.png?raw=true" alt="Fancy Preset">
 </details>
