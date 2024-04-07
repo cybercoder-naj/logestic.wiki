@@ -62,6 +62,23 @@ const app = new Elysia()
   });
 ```
 
+**Optionally:** You can define an `onRequest` function if you wish to enable logging as soon as the request arrives. This function only provides you with a request object from [PreContext](https://elysiajs.com/life-cycle/request.html#pre-context).
+
+```typescript
+/* ... */
+  .format({
+    onRequest(request) {
+      return `${request.method} has been requested`
+    },
+    onSuccess({ method, path }) {
+      return `${method} ${path} was called and handled without server error.`;
+    },
+    onFailure({ request, error, code }) {
+      return `Oops, ${error} was thrown with code: ${code}`;
+    }
+  });
+```
+
 ## Configuration
 
 ### Options
