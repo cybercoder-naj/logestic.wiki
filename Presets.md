@@ -27,3 +27,10 @@ Here is a list of presets:
 <pre>  .use(Logestic.preset('fancy'))</pre>
 <img src="https://github.com/cybercoder-naj/logestic/blob/main/screenshots/fancy.png?raw=true" alt="Fancy Preset">
 </details>
+
+<details>
+<summary>commontz</summary>
+<blockquote>This preset is similar to <i>common</i> but the time logged is in the server's timezone.</blockquote>
+<pre>  .use(Logestic.preset('commontz'))</pre>
+<img src="https://github.com/cybercoder-naj/logestic/blob/main/screenshots/commontz.png?raw=true" alt="Fancy Preset">
+</details>
