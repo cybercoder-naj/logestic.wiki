@@ -28,3 +28,4 @@ There are two ways you can add logging to your project.
 
 - [@cybercoder-naj](https://github.com/cybercoder-naj)
 - [@fecony](https://github.com/fecony) (For suggesting solution to type-safety)
+- [@suryavirkapur](https://github.com/suryavirkapur)
